@@ -52,16 +52,16 @@
   },
   "dependencies": {
     "sdp-transform": "^3.0.0",
-    "systeminformation": "^5.33.24"
+    "systeminformation": "^5.33.26"
   },
   "peerDependencies": {
     "@camera.ui/sdk": ">=1.2.15"
   },
   "devDependencies": {
-    "@camera.ui/sdk": "~1.5.1",
+    "@camera.ui/sdk": "~1.5.2",
     "@seydx/fix-path": "^5.0.0",
     "@stylistic/eslint-plugin": "^5.10.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/sdp-transform": "^3.0.0",
     "@typescript-eslint/parser": "^8.74.0",
     "ansicolor": "^2.0.3",
@@ -74,7 +74,7 @@
     "typescript": "5.9.3",
     "typescript-eslint": "^8.74.0",
     "updates": "^20.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "author": "seydx (https://github.com/cameraui/common)",
   "bugs": {
