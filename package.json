@@ -36,7 +36,7 @@
     "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "5.9.3",
-    "updates": "^20.0.2"
+    "updates": "^20.1.0"
   },
   "allowScripts": {
     "esbuild": true,
