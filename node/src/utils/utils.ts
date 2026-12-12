@@ -71,7 +71,7 @@ export async function *AsyncGeneratorTimeout<T>(generator: AsyncGenerator<T>, ms
     if (nextValue.done) break;
     yield nextValue.value;
   }
-}
+};
 
 export function toQuery(data: any): string {
   let query = '';
