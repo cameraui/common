@@ -3,7 +3,7 @@ import { networkInterfaces } from 'os';
 import { networkInterfaces as ni } from 'systeminformation';
 
 import type { NetworkInterfaceInfo } from 'os';
-import type { Systeminformation } from 'systeminformation';
+import type { NetworkInterfaceData } from 'systeminformation/common/types';
 
 export type IPVersion = 'ipv4' | 'ipv6';
 
@@ -145,7 +145,7 @@ export const fetchViableNetworkAddresses = (): UsableNetworkAddress[] => {
   }));
 };
 
-export const getSystemNetworkInterfaces = async (): Promise<Systeminformation.NetworkInterfacesData[]> => {
+export const getSystemNetworkInterfaces = async (): Promise<NetworkInterfaceData[]> => {
   let allInterfaces = await ni();
 
   if (!Array.isArray(allInterfaces)) {

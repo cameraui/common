@@ -52,7 +52,7 @@
   },
   "dependencies": {
     "sdp-transform": "^3.0.0",
-    "systeminformation": "^5.33.32"
+    "systeminformation": "^6.0.2"
   },
   "peerDependencies": {
     "@camera.ui/sdk": ">=1.2.15"
@@ -61,18 +61,18 @@
     "@camera.ui/sdk": "~1.5.5",
     "@seydx/fix-path": "^5.0.0",
     "@stylistic/eslint-plugin": "5.10.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/sdp-transform": "^3.0.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "ansicolor": "^2.0.3",
     "eslint": "9.39.2",
     "globals": "^17.15.0",
     "pick-port": "^2.2.1",
     "prettier": "^3.10.2",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "tsyringe": "^4.10.0",
     "typescript": "5.9.3",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "updates": "^20.1.0",
     "vitest": "^5.1.2"
   },
