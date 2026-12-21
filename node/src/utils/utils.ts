@@ -144,8 +144,8 @@ export function isEqual(first: any, second: any, ignoreOrder = false): boolean {
   if ((first === undefined || second === undefined || first === null || second === null) && (first || second)) {
     return false;
   }
-  const firstType = first?.constructor.name;
-  const secondType = second?.constructor.name;
+  const firstType = typeName(first);
+  const secondType = typeName(second);
   if (firstType !== secondType) {
     return false;
   }
@@ -184,7 +184,8 @@ export function isEqual(first: any, second: any, ignoreOrder = false): boolean {
         if (first[fKeys[i]] === second[fKeys[i]]) {
           continue;
         }
-        if (first[fKeys[i]] && (first[fKeys[i]].constructor.name === 'Array' || first[fKeys[i]].constructor.name === 'Object')) {
+        const valueType = typeName(first[fKeys[i]]);
+        if (valueType === 'Array' || valueType === 'Object') {
           equal = isEqual(first[fKeys[i]], second[fKeys[i]], ignoreOrder);
           if (!equal) {
             break;
@@ -201,6 +202,13 @@ export function isEqual(first: any, second: any, ignoreOrder = false): boolean {
     return equal;
   }
   return first === second;
+}
+
+function typeName(value: unknown): string | undefined {
+  if (value === null || value === undefined) return undefined;
+  if (Array.isArray(value)) return 'Array';
+  const prototype = Object.getPrototypeOf(value);
+  return prototype === null ? 'Object' : prototype.constructor?.name;
 }
 
 export function orderBy(array: any[], keys: string[], orders: ('asc' | 'desc')[]) {
