@@ -52,7 +52,7 @@
   },
   "dependencies": {
     "sdp-transform": "^3.0.0",
-    "systeminformation": "^6.0.5"
+    "systeminformation": "^6.1.1"
   },
   "peerDependencies": {
     "@camera.ui/sdk": ">=1.2.15"
@@ -69,7 +69,7 @@
     "globals": "^17.15.0",
     "pick-port": "^2.2.1",
     "prettier": "^3.10.3",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "tsyringe": "^4.10.0",
     "typescript": "5.9.3",
     "typescript-eslint": "^8.76.0",
